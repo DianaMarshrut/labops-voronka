@@ -1,0 +1,4 @@
+sha256 cfbbb4fd97964e52f8b9122e39831449ea9fb965dd72566eea67229abcb3a462
+voronka/SKILL.md
+voronka/references/sources.md
+voronka/templates/report.html
