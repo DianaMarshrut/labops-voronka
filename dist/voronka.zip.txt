@@ -1,4 +1,4 @@
-sha256 4445363769f29d58e1e36d966173acf7327ef0789db9998e5da0dcb58ddce065
+sha256 844e272eb047a30fca8793b91903215532e561a9225e0f1b49f025f75b29ab67
 voronka/SKILL.md
 voronka/references/sources.md
 voronka/templates/report.html
